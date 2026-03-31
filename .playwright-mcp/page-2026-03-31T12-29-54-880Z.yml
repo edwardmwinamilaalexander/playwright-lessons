@@ -1,0 +1,1041 @@
+- generic [active] [ref=e1]:
+  - navigation [ref=e3]:
+    - generic [ref=e4]:
+      - button "Menu" [ref=e5] [cursor=pointer]:
+        - img [ref=e6]
+      - link "Home" [ref=e8] [cursor=pointer]:
+        - /url: https://mashable.com
+        - img [ref=e10]
+      - generic [ref=e47] [cursor=pointer]:
+        - button "Search" [ref=e48]:
+          - img [ref=e49]
+        - generic [ref=e51]: Search
+  - generic [ref=e52]:
+    - generic [ref=e53]:
+      - link "apple macbook, amazon kindle, apple watch on purple background with sticker that reads 'spring sale'" [ref=e54] [cursor=pointer]:
+        - /url: /article/best-amazon-big-spring-sale-deals-apple-kindle-bose-ninja-2026
+        - img "apple macbook, amazon kindle, apple watch on purple background with sticker that reads 'spring sale'" [ref=e56]
+      - 'link "Save big Amazon''s Big Spring Sale: See 100+ deals on Apple, Kindle, Bose, and more" [ref=e59] [cursor=pointer]':
+        - /url: /article/best-amazon-big-spring-sale-deals-apple-kindle-bose-ninja-2026
+        - generic [ref=e60]: Save big
+        - generic [ref=e61]: "Amazon's Big Spring Sale: See 100+ deals on Apple, Kindle, Bose, and more"
+    - generic [ref=e63]:
+      - 'link "MacBooks, DJI drones, and Kindles Amazon Big Spring Sale live blog: See the latest deals" [ref=e65] [cursor=pointer]':
+        - /url: /live/amazon-spring-sale-live-deal-updates-apple-dji-kindle-2026
+        - generic [ref=e66]: MacBooks, DJI drones, and Kindles
+        - generic [ref=e67]: "Amazon Big Spring Sale live blog: See the latest deals"
+      - separator [ref=e68]
+      - link "Prepare for launch What 'home' will look like for the Artemis 2 crew headed to the moon" [ref=e70] [cursor=pointer]:
+        - /url: /article/artemis-2-orion-spacecraft-facts
+        - generic [ref=e71]: Prepare for launch
+        - generic [ref=e72]: What 'home' will look like for the Artemis 2 crew headed to the moon
+      - separator [ref=e73]
+      - 'link "Power to the people Mashable 101 Fan Fave: Tell us about your favorite creators" [ref=e75] [cursor=pointer]':
+        - /url: https://survey.alchemer.com/s3/8757028/2f364b3d9f89
+        - generic [ref=e76]: Power to the people
+        - generic [ref=e77]: "Mashable 101 Fan Fave: Tell us about your favorite creators"
+  - generic [ref=e79]: ADVERTISEMENT
+  - generic [ref=e80]:
+    - generic [ref=e82]:
+      - heading "Trending" [level=2] [ref=e83]
+      - generic [ref=e84]:
+        - 'link "NYT Connections hints today: Clues, answers for March 30, 2026" [ref=e85] [cursor=pointer]':
+          - /url: /article/nyt-connections-hint-answer-today-march-30-2026
+        - separator [ref=e86]
+        - link "Stephen Colbert gleefully recaps the best signs at the 'No Kings' protest" [ref=e87] [cursor=pointer]:
+          - /url: /video/stephen-colbert-no-kings-protest-best-signs-trump
+        - separator [ref=e88]
+        - 'link "Wordle today: Answer, hints for March 30, 2026" [ref=e89] [cursor=pointer]':
+          - /url: /article/wordle-today-answer-march-30-2026
+        - separator [ref=e90]
+        - link "'Paradise' Season 2's explosive finale reveals the truth about Alex" [ref=e91] [cursor=pointer]:
+          - /url: /article/paradise-season-2-ending-explained-alex
+    - generic [ref=e93]:
+      - heading "Tech" [level=2] [ref=e94]
+      - generic [ref=e95]:
+        - link [ref=e96] [cursor=pointer]:
+          - /url: /article/social-media-addiction-lawsuit-opinion
+          - img [ref=e97]
+        - link "We didn't grow up on social media. We grew up on digital nicotine." [ref=e98] [cursor=pointer]:
+          - /url: /article/social-media-addiction-lawsuit-opinion
+        - separator [ref=e99]
+        - 'link "Live updates on Amazon Big Spring Sale 2026: Record-low prices on Apple MacBooks, DJI drones, Sony headphones, and Kindles" [ref=e100] [cursor=pointer]':
+          - /url: /live/amazon-spring-sale-live-deal-updates-apple-dji-kindle-sony-2026
+        - separator [ref=e101]
+        - link "Everything you need to know about the malware stealing data from Mac users" [ref=e102] [cursor=pointer]:
+          - /url: /article/infiniti-stealer-malware-targets-mac-user-data
+        - separator [ref=e103]
+        - link "AI facial recognition led to a grandma being wrongly jailed" [ref=e104] [cursor=pointer]:
+          - /url: /article/clearview-ai-facial-recognition-jail-grandma
+        - link "More Tech" [ref=e105] [cursor=pointer]:
+          - /url: /tech
+          - text: More Tech
+          - img [ref=e106]
+    - generic [ref=e108]:
+      - heading "Entertainment" [level=2] [ref=e109]
+      - generic [ref=e110]:
+        - link [ref=e111] [cursor=pointer]:
+          - /url: /video/lily-du-grant-obrien-say-more-interview
+          - generic [ref=e112]:
+            - img [ref=e113]
+            - img [ref=e115]
+        - link "TV Shows" [ref=e116] [cursor=pointer]:
+          - /url: /category/tv-shows
+        - link "'Dirty Laundry's Lily Du and Grant O'Brien on the Dropout show's secrets" [ref=e117] [cursor=pointer]:
+          - /url: /video/lily-du-grant-obrien-say-more-interview
+        - separator [ref=e118]
+        - link "Jon Stewart has a brutal reaction to Trump waffling about pens" [ref=e119] [cursor=pointer]:
+          - /url: /video/jon-stewart-trump-pens
+        - separator [ref=e120]
+        - 'link "''The Drama'' review: Zendaya and Robert Pattinson deliver cringe comedy in troubling wedding romance" [ref=e121] [cursor=pointer]':
+          - /url: /article/the-drama-movie-review-zendaya
+        - separator [ref=e122]
+        - 'link "How to watch ''Scream 7'': When the new Ghostface movie hits streaming" [ref=e123] [cursor=pointer]':
+          - /url: /article/how-to-watch-scream-7
+        - link "More Entertainment" [ref=e124] [cursor=pointer]:
+          - /url: /entertainment
+          - text: More Entertainment
+          - img [ref=e125]
+  - generic [ref=e128]:
+    - generic [ref=e129]:
+      - heading "Creator Hub" [level=2] [ref=e130]
+      - link "More Creator Hub" [ref=e131] [cursor=pointer]:
+        - /url: https://mashable.com/category/creators
+        - text: More Creator Hub
+        - img [ref=e132]
+    - generic [ref=e134]:
+      - generic [ref=e135]:
+        - 'link "The Mashable 101: The creators shaping the internet in 2025" [ref=e136] [cursor=pointer]':
+          - /url: /article/the-mashable-101-page
+          - 'img "The Mashable 101: The creators shaping the internet in 2025" [ref=e137]'
+        - link "Digital Culture" [ref=e138] [cursor=pointer]:
+          - /url: /category/digital-culture
+        - 'link "The Mashable 101: The creators shaping the internet in 2025" [ref=e139] [cursor=pointer]':
+          - /url: /article/the-mashable-101-page
+      - generic [ref=e140]:
+        - link "YouTube logo" [ref=e141] [cursor=pointer]:
+          - /url: /article/most-subscribed-youtube-channels
+          - img "YouTube logo" [ref=e142]
+        - link "Digital Culture" [ref=e143] [cursor=pointer]:
+          - /url: /category/digital-culture
+        - link "Top 10 YouTube channels with the most subscribers" [ref=e144] [cursor=pointer]:
+          - /url: /article/most-subscribed-youtube-channels
+      - generic [ref=e145]:
+        - link "TikTok logo" [ref=e146] [cursor=pointer]:
+          - /url: /article/most-tiktok-followers
+          - img "TikTok logo" [ref=e147]
+        - link "Digital Culture" [ref=e148] [cursor=pointer]:
+          - /url: /category/digital-culture
+        - link "The content creators with the most TikTok followers - see the top 10." [ref=e149] [cursor=pointer]:
+          - /url: /article/most-tiktok-followers
+      - generic [ref=e150]:
+        - link "man surrounded by tech gear" [ref=e151] [cursor=pointer]:
+          - /url: /article/jesse-frost-no-till-growers-youtube-content-creation-tools
+          - img "man surrounded by tech gear" [ref=e152]
+        - link "Tech" [ref=e153] [cursor=pointer]:
+          - /url: /tech
+        - link "These are the essential content creator tools for farmer and podcast host Jesse Frost" [ref=e154] [cursor=pointer]:
+          - /url: /article/jesse-frost-no-till-growers-youtube-content-creation-tools
+  - generic [ref=e156]:
+    - generic [ref=e157]:
+      - heading "Amazon Big Spring Sale" [level=2] [ref=e158]
+      - link "More Amazon Big Spring Sale" [ref=e159] [cursor=pointer]:
+        - /url: /category/amazon-spring-sale
+        - text: More Amazon Big Spring Sale
+        - img [ref=e160]
+    - generic [ref=e162]:
+      - generic [ref=e163]:
+        - link "Two pillows, a green lawn mower, and a yellow cordless drill arranged on green and blue backdrop" [ref=e164] [cursor=pointer]:
+          - /url: /article/best-home-depot-spring-sale-deals-power-tools-dewalt-ryobi-milwaukee-2026
+          - img "Two pillows, a green lawn mower, and a yellow cordless drill arranged on green and blue backdrop" [ref=e165]
+        - link "House & Home" [ref=e166] [cursor=pointer]:
+          - /url: /category/house-home
+        - link "The best deals in Home Depot's Spring Sale — score free power tools from Ryobi, DeWalt, and Milwaukee" [ref=e167] [cursor=pointer]:
+          - /url: /article/best-home-depot-spring-sale-deals-power-tools-dewalt-ryobi-milwaukee-2026
+      - generic [ref=e168]:
+        - link "a woman wearing the apple airpods max 2" [ref=e169] [cursor=pointer]:
+          - /url: /article/march-26-best-amazon-spring-sale-apple-airpods-max-2-preorder-deal
+          - img "a woman wearing the apple airpods max 2" [ref=e170]
+        - link "Headphones" [ref=e171] [cursor=pointer]:
+          - /url: /category/headphones
+        - 'link "Red alert: Apple''s brand-new AirPods Max 2 are $20 off for Amazon''s Big Spring Sale" [ref=e172] [cursor=pointer]':
+          - /url: /article/march-26-best-amazon-spring-sale-apple-airpods-max-2-preorder-deal
+      - generic [ref=e173]:
+        - link "past-gen tech on sale during amazon's big spring sale 2026" [ref=e174] [cursor=pointer]:
+          - /url: /article/best-amazon-big-spring-sale-last-gen-tech-deals-2026
+          - img "past-gen tech on sale during amazon's big spring sale 2026" [ref=e175]
+        - link "Tech" [ref=e176] [cursor=pointer]:
+          - /url: /tech
+        - 'link "Amazon is clearing out last-gen tech during the Big Spring Sale: Apple and Sony on sale" [ref=e177] [cursor=pointer]':
+          - /url: /article/best-amazon-big-spring-sale-last-gen-tech-deals-2026
+      - generic [ref=e178]:
+        - link "pairs of airpods against a rainbow background" [ref=e179] [cursor=pointer]:
+          - /url: /article/best-amazon-spring-sale-airpods-deals-pro-3-2026
+          - img "pairs of airpods against a rainbow background" [ref=e180]
+        - link "Earbuds" [ref=e181] [cursor=pointer]:
+          - /url: /category/earbuds
+        - link "The best AirPods deals from Amazon's Big Spring Sale — score AirPods Pro 3 for under $200 while you still can" [ref=e182] [cursor=pointer]:
+          - /url: /article/best-amazon-spring-sale-airpods-deals-pro-3-2026
+      - generic [ref=e183]:
+        - link "dreame x60 robot vacuum and mop with dock in living room" [ref=e184] [cursor=pointer]:
+          - /url: /article/march-31-best-amazon-spring-sale-dreame-x60-robot-vacuum-deal
+          - img "dreame x60 robot vacuum and mop with dock in living room" [ref=e185]
+        - link "Tech" [ref=e186] [cursor=pointer]:
+          - /url: /tech
+        - 'link "Last chance: Dreame''s flagship X60 robot vacuum hits lowest ever price — save $340 in Big Spring Sale" [ref=e187] [cursor=pointer]':
+          - /url: /article/march-31-best-amazon-spring-sale-dreame-x60-robot-vacuum-deal
+  - generic [ref=e188]:
+    - generic [ref=e189]:
+      - generic [ref=e190]:
+        - generic [ref=e191]:
+          - heading "Games" [level=2] [ref=e192]
+          - img "Mashable Games Dice" [ref=e193]
+        - link "More Gaming News" [ref=e194] [cursor=pointer]:
+          - /url: https://mashable.com/category/games
+          - text: More Gaming News
+          - img [ref=e195]
+      - generic [ref=e197]:
+        - generic [ref=e198]:
+          - link [ref=e199] [cursor=pointer]:
+            - /url: https://games.mashable.com/
+            - img [ref=e200]
+          - link "Play free daily crosswords, solitaire, sudoku and more!" [ref=e201] [cursor=pointer]:
+            - /url: https://games.mashable.com/
+        - generic [ref=e202]:
+          - link [ref=e203] [cursor=pointer]:
+            - /url: /article/nyt-connections-hint-answer-today-march-31-2026
+            - generic [ref=e204]:
+              - img [ref=e205]
+              - img [ref=e207]
+          - 'link "NYT Connections hints today: Clues, answers for March 31, 2026" [ref=e208] [cursor=pointer]':
+            - /url: /article/nyt-connections-hint-answer-today-march-31-2026
+        - generic [ref=e209]:
+          - link [ref=e210] [cursor=pointer]:
+            - /url: /article/wordle-today-answer-march-31-2026
+            - generic [ref=e211]:
+              - img [ref=e212]
+              - img [ref=e214]
+          - 'link "Wordle today: Answer, hints for March 31, 2026" [ref=e215] [cursor=pointer]':
+            - /url: /article/wordle-today-answer-march-31-2026
+        - generic [ref=e216]:
+          - link [ref=e217] [cursor=pointer]:
+            - /url: /article/nyt-mini-crossword-answers-hints-march-31-2026
+            - generic [ref=e218]:
+              - img [ref=e219]
+              - img [ref=e221]
+          - link "NYT Mini crossword answers, hints for March 31, 2026" [ref=e222] [cursor=pointer]:
+            - /url: /article/nyt-mini-crossword-answers-hints-march-31-2026
+        - generic [ref=e223]:
+          - link [ref=e224] [cursor=pointer]:
+            - /url: /article/strands-nyt-hint-march-31-2026
+            - generic [ref=e225]:
+              - img [ref=e226]
+              - img [ref=e228]
+          - link "NYT Strands hints, answers for March 31, 2026" [ref=e229] [cursor=pointer]:
+            - /url: /article/strands-nyt-hint-march-31-2026
+        - generic [ref=e230]:
+          - link [ref=e231] [cursor=pointer]:
+            - /url: https://games.mashable.com/games/todays-hurdle
+            - img [ref=e232]
+          - 'link "Play Now: Today’s Hurdle puzzle" [ref=e233] [cursor=pointer]':
+            - /url: https://games.mashable.com/games/todays-hurdle
+        - generic [ref=e234]:
+          - link [ref=e235] [cursor=pointer]:
+            - /url: https://games.mashable.com/games/classic-solitaire
+            - img [ref=e236]
+          - 'link "Play Now: Solitaire Card Game" [ref=e237] [cursor=pointer]':
+            - /url: https://games.mashable.com/games/classic-solitaire
+        - generic [ref=e238]:
+          - link [ref=e239] [cursor=pointer]:
+            - /url: https://games.mashable.com/games/daily-crossword
+            - img [ref=e240]
+          - 'link "Play Now: Daily Crossword" [ref=e241] [cursor=pointer]':
+            - /url: https://games.mashable.com/games/daily-crossword
+    - img "Mashable Games Crossword Boxes Horizontal" [ref=e243]
+    - img "Mashable Games Crossword Boxes Vertical" [ref=e245]
+    - img "Mashable Games Puzzle Piece" [ref=e247]
+  - generic [ref=e249]:
+    - generic [ref=e250]:
+      - heading "Digital Culture" [level=2] [ref=e251]
+      - link "More Digital Culture" [ref=e252] [cursor=pointer]:
+        - /url: https://mashable.com/category/digital-culture
+        - text: More Digital Culture
+        - img [ref=e253]
+    - generic [ref=e255]:
+      - generic [ref=e256]:
+        - link "A row of red Kit Kat bars." [ref=e257] [cursor=pointer]:
+          - /url: /article/kit-kat-heist-internet-reacts
+          - img "A row of red Kit Kat bars." [ref=e258]
+        - link "Digital Culture" [ref=e259] [cursor=pointer]:
+          - /url: /category/digital-culture
+        - link "A 12-ton KitKat heist is breaking the internet" [ref=e260] [cursor=pointer]:
+          - /url: /article/kit-kat-heist-internet-reacts
+      - generic [ref=e261]:
+        - link "J.K. Rowling with a broken heart behind her in the colors of the trans pride flag. Behind her is a collage of her transphobic posts." [ref=e262] [cursor=pointer]:
+          - /url: /article/jk-rowling-controversy-timeline
+          - img "J.K. Rowling with a broken heart behind her in the colors of the trans pride flag. Behind her is a collage of her transphobic posts." [ref=e263]
+        - link "Digital Culture" [ref=e264] [cursor=pointer]:
+          - /url: /category/digital-culture
+        - link "J.K. Rowling controversy explained" [ref=e265] [cursor=pointer]:
+          - /url: /article/jk-rowling-controversy-timeline
+      - generic [ref=e266]:
+        - link "Three AI-generated novel covers for 'the Starless Crown,' 'the Probability Garden,' and 'the Unraveling of Whispers.'" [ref=e267] [cursor=pointer]:
+          - /url: /article/ai-can-write-ya-novels
+          - img "Three AI-generated novel covers for 'the Starless Crown,' 'the Probability Garden,' and 'the Unraveling of Whispers.'" [ref=e268]
+        - link "Digital Culture" [ref=e269] [cursor=pointer]:
+          - /url: /category/digital-culture
+        - link "I read this website's free AI-written YA novels so you don't have to" [ref=e270] [cursor=pointer]:
+          - /url: /article/ai-can-write-ya-novels
+      - generic [ref=e271]:
+        - link "BTS in New York City for Spotify event" [ref=e272] [cursor=pointer]:
+          - /url: /article/bts-swim-nyc-spotify-hooligan-lyric-fans
+          - img "BTS in New York City for Spotify event" [ref=e273]
+        - link "Digital Culture" [ref=e274] [cursor=pointer]:
+          - /url: /category/digital-culture
+        - link "BTS bring 'Arirang' to NYC and break down that chaotic 'Hooligan' lyric" [ref=e275] [cursor=pointer]:
+          - /url: /article/bts-swim-nyc-spotify-hooligan-lyric-fans
+  - generic [ref=e276]:
+    - heading "Watch Now" [level=2] [ref=e277]
+    - generic [ref=e278]:
+      - generic [ref=e279]:
+        - link "A man in a green shirt stands in a pub holding a plate of fries." [ref=e280] [cursor=pointer]:
+          - /url: /video/jamie-dornan-snl-uk-song-british-themed-pub
+          - generic [ref=e281]:
+            - img [ref=e282]
+            - img "A man in a green shirt stands in a pub holding a plate of fries." [ref=e284]
+        - link "Jamie Dornan leads 'SNL UK' song roasting British tourists" [ref=e285] [cursor=pointer]:
+          - /url: /video/jamie-dornan-snl-uk-song-british-themed-pub
+      - generic [ref=e286]:
+        - 'link "Recent representations of motherhood on film: (from left) Amy Adams in ''Nightbitch'', Jennifer Lawrence in ''Die My Love'', and Rose Byrne in ''If I Had Legs I''d Kick You''" [ref=e287] [cursor=pointer]':
+          - /url: /video/the-end-of-hollywoods-bad-moms-jennifer-lawrence-amy-adams-rose-byrne-how
+          - generic [ref=e288]:
+            - img [ref=e289]
+            - 'img "Recent representations of motherhood on film: (from left) Amy Adams in ''Nightbitch'', Jennifer Lawrence in ''Die My Love'', and Rose Byrne in ''If I Had Legs I''d Kick You''" [ref=e291]'
+        - link "Is This The End of Hollywood's ‘Bad Moms’?" [ref=e292] [cursor=pointer]:
+          - /url: /video/the-end-of-hollywoods-bad-moms-jennifer-lawrence-amy-adams-rose-byrne-how
+      - generic [ref=e293]:
+        - link "A man in a suit sits behind a talk show desk. In the top left is an image of a woman walking along a corridor with a robot." [ref=e294] [cursor=pointer]:
+          - /url: /video/daily-show-josh-johnson-melania-trump-robot
+          - generic [ref=e295]:
+            - img [ref=e296]
+            - img "A man in a suit sits behind a talk show desk. In the top left is an image of a woman walking along a corridor with a robot." [ref=e298]
+        - link "'The Daily Show's Josh Johnson reacts to Melania Trump's robot" [ref=e299] [cursor=pointer]:
+          - /url: /video/daily-show-josh-johnson-melania-trump-robot
+      - generic [ref=e300]:
+        - link "A man behind a talk show desk gestures angrily. In the top left is an image of the president speaking to an off-camera reporter." [ref=e301] [cursor=pointer]:
+          - /url: /video/seth-meyers-rant-trump-paperclip
+          - generic [ref=e302]:
+            - img [ref=e303]
+            - img "A man behind a talk show desk gestures angrily. In the top left is an image of the president speaking to an off-camera reporter." [ref=e305]
+        - link "Seth Meyers spends 2 minutes ranting about Trump's bizarre paperclip story" [ref=e306] [cursor=pointer]:
+          - /url: /video/seth-meyers-rant-trump-paperclip
+    - link "More Videos" [ref=e307] [cursor=pointer]:
+      - /url: https://mashable.com/videos
+      - text: More Videos
+      - img [ref=e308]
+  - generic [ref=e311]: ADVERTISEMENT
+  - generic [ref=e312]:
+    - generic [ref=e313]:
+      - heading "Life" [level=2] [ref=e314]
+      - generic [ref=e315]:
+        - link [ref=e316] [cursor=pointer]:
+          - /url: /article/mars-life-asteroid-microbes-lithopanspermia
+          - img [ref=e317]
+        - link "Space" [ref=e318] [cursor=pointer]:
+          - /url: /category/space
+        - generic [ref=e319]: "|"
+        - generic [ref=e320]: hardy as hell
+        - link "Space-traveling microbes? An unusual experiment shocked skeptics." [ref=e321] [cursor=pointer]:
+          - /url: /article/mars-life-asteroid-microbes-lithopanspermia
+        - separator [ref=e322]
+        - 'link "Stick vacuums deals in Amazon''s Spring Sale: Shark is dunking on Dyson so far" [ref=e323] [cursor=pointer]':
+          - /url: /article/best-amazon-spring-sale-cordless-vacuum-deals-live-now-2026
+        - separator [ref=e324]
+        - link "'Castfishing' is the latest scam, and it's scarily like sextortion" [ref=e325] [cursor=pointer]:
+          - /url: /article/castfishing-scam-is-scarily-like-sextortion
+        - separator [ref=e326]
+        - link "New Tinder users in the UK will now need to scan their faces" [ref=e327] [cursor=pointer]:
+          - /url: /article/tinder-now-requires-face-check-in-uk
+        - link "More Life" [ref=e328] [cursor=pointer]:
+          - /url: /life
+          - text: More Life
+          - img [ref=e329]
+    - generic [ref=e331]:
+      - heading "Reviews" [level=2] [ref=e332]
+      - generic [ref=e333]:
+        - link [ref=e334] [cursor=pointer]:
+          - /url: /review/nothing-4a-pro
+          - img [ref=e335]
+        - 'link "Nothing (4a) Pro review: a stylish competitor to the Google Pixel" [ref=e336] [cursor=pointer]':
+          - /url: /review/nothing-4a-pro
+        - separator [ref=e337]
+        - link "Soundcore's Aerofit 2 Pro are the answer for people who can't decide between open and noise-cancelling earbuds" [ref=e338] [cursor=pointer]:
+          - /url: /review/soundcore-aerofit-2-pro
+        - separator [ref=e339]
+        - 'link "Review: The OnePlus Pad Go 2 looks a lot like an iPad, but it''s not quite as powerful" [ref=e340] [cursor=pointer]':
+          - /url: /review/oneplus-pad-go-2
+        - separator [ref=e341]
+        - 'link "Review: The new M5 MacBook Air is incredible. I wish it was $200 cheaper." [ref=e342] [cursor=pointer]':
+          - /url: /review/m5-macbook-air
+        - link "More Reviews" [ref=e343] [cursor=pointer]:
+          - /url: https://mashable.com/review
+          - text: More Reviews
+          - img [ref=e344]
+    - generic [ref=e346]:
+      - heading "Best Products" [level=2] [ref=e347]
+      - generic [ref=e348]:
+        - link [ref=e349] [cursor=pointer]:
+          - /url: /gifts/best-deals-this-week
+          - img [ref=e350]
+        - link "The best deals this week, according to Mashable's team of shopping experts" [ref=e351] [cursor=pointer]:
+          - /url: /gifts/best-deals-this-week
+        - separator [ref=e352]
+        - 'link "The best hookup apps for 2026: I swiped until my thumb hurt" [ref=e353] [cursor=pointer]':
+          - /url: /roundup/best-hookup-apps-2026
+        - separator [ref=e354]
+        - 'link "The best MacBooks to buy in 2026: Apple has a new budget laptop (and it rocks)" [ref=e355] [cursor=pointer]':
+          - /url: /roundup/best-macbooks-2026-tested
+        - separator [ref=e356]
+        - 'link "Spring cleaning starter kit: 12 products that''ll make it easy to keep things pristine year-round" [ref=e357] [cursor=pointer]':
+          - /url: /roundup/spring-cleaning-starter-kit
+        - link "More of the Best" [ref=e358] [cursor=pointer]:
+          - /url: https://mashable.com/roundups
+          - text: More of the Best
+          - img [ref=e359]
+  - generic [ref=e361]:
+    - generic [ref=e362]:
+      - heading "Social Good" [level=2] [ref=e363]
+      - generic [ref=e364]:
+        - link [ref=e365] [cursor=pointer]:
+          - /url: /article/tiktok-mindfulness-chinese-auntie-stretches
+          - img [ref=e366]
+        - link "TikTok's mindfulness tips are getting better. These 3 worked for me" [ref=e367] [cursor=pointer]:
+          - /url: /article/tiktok-mindfulness-chinese-auntie-stretches
+        - separator [ref=e368]
+        - link "White House launches mobile app, includes live feeds and ICE reporting line" [ref=e369] [cursor=pointer]:
+          - /url: /article/white-house-launches-mobile-app
+        - separator [ref=e370]
+        - link "How to recycle Amazon packaging from your Big Spring Sale purchases (yes, all of it)" [ref=e371] [cursor=pointer]:
+          - /url: /article/how-to-recycle-amazon-packaging
+        - separator [ref=e372]
+        - link "Melania Trump brings humanoid robots to the White House" [ref=e373] [cursor=pointer]:
+          - /url: /article/melania-trump-ai-robot-white-house
+        - link "More Social Good" [ref=e374] [cursor=pointer]:
+          - /url: https://mashable.com/category/social-good
+          - text: More Social Good
+          - img [ref=e375]
+    - generic [ref=e377]:
+      - heading "Science" [level=2] [ref=e378]
+      - generic [ref=e379]:
+        - link [ref=e380] [cursor=pointer]:
+          - /url: /article/moon-phase-today-march-30
+          - img [ref=e381]
+        - 'link "Moon phase today: What the Moon will look like on March 30" [ref=e382] [cursor=pointer]':
+          - /url: /article/moon-phase-today-march-30
+        - separator [ref=e383]
+        - 'link "Moon phase today: What the Moon will look like on March 29" [ref=e384] [cursor=pointer]':
+          - /url: /article/moon-phase-today-march-29
+        - separator [ref=e385]
+        - 'link "Moon phase today: What the Moon will look like on March 28" [ref=e386] [cursor=pointer]':
+          - /url: /article/moon-phase-today-march-28
+        - separator [ref=e387]
+        - 'link "Moon phase today: What the Moon will look like on March 27" [ref=e388] [cursor=pointer]':
+          - /url: /article/moon-phase-today-march-27
+        - link "More Science" [ref=e389] [cursor=pointer]:
+          - /url: /science
+          - text: More Science
+          - img [ref=e390]
+    - generic [ref=e392]:
+      - heading "Deals" [level=2] [ref=e393]
+      - generic [ref=e394]:
+        - link [ref=e395] [cursor=pointer]:
+          - /url: /article/best-amazon-spring-sale-headphones-deals-bose-sony-apple-2026
+          - img [ref=e396]
+        - link "I test headphones and earbuds — here's what you can still buy during Amazon's Spring Sale" [ref=e397] [cursor=pointer]:
+          - /url: /article/best-amazon-spring-sale-headphones-deals-bose-sony-apple-2026
+        - separator [ref=e398]
+        - link "Anker charger deals are powering Amazon's Big Spring Sale — last chance to save on smart chargers and charging stations" [ref=e399] [cursor=pointer]:
+          - /url: /article/best-amazon-spring-sale-anker-charger-deals-2026
+        - separator [ref=e400]
+        - 'link "Amazon''s Spring Sale is still live: We found 100+ deals on Apple, Kindle, Bose, and Sony" [ref=e401] [cursor=pointer]':
+          - /url: /article/best-amazon-big-spring-sale-deals-apple-kindle-bose-ninja-live-2026
+        - separator [ref=e402]
+        - 'link "50+ Amazon Spring Sale deals on outdoor gear: Owala water bottles, Anker power stations, Solo Stoves, and more" [ref=e403] [cursor=pointer]':
+          - /url: /article/best-amazon-spring-sale-outdoor-deals-live-now-2026
+        - link "More Deals" [ref=e404] [cursor=pointer]:
+          - /url: https://mashable.com/deals
+          - text: More Deals
+          - img [ref=e405]
+  - generic [ref=e408]:
+    - generic [ref=e409]:
+      - heading "Watch Guides" [level=2] [ref=e410]
+      - link "More Watch Guides" [ref=e411] [cursor=pointer]:
+        - /url: https://mashable.com/category/watch-guides
+        - text: More Watch Guides
+        - img [ref=e412]
+    - generic [ref=e414]:
+      - generic [ref=e415]:
+        - link "A composite of images from shows and films releasing this week." [ref=e416] [cursor=pointer]:
+          - /url: /article/new-to-streaming-march-27-2026
+          - img "A composite of images from shows and films releasing this week." [ref=e417]
+        - link "Movies" [ref=e418] [cursor=pointer]:
+          - /url: /category/movies
+        - link "What's new to streaming this week? (March 27, 2026)" [ref=e419] [cursor=pointer]:
+          - /url: /article/new-to-streaming-march-27-2026
+      - generic [ref=e420]:
+        - link "wide shot of dodgers stadium baseball field" [ref=e421] [cursor=pointer]:
+          - /url: /article/how-to-watch-mlb-2026-streaming-guide
+          - img "wide shot of dodgers stadium baseball field" [ref=e422]
+        - link "Entertainment" [ref=e423] [cursor=pointer]:
+          - /url: /entertainment
+        - 'link "MLB 2026 streaming guide: How to watch every baseball game this season" [ref=e424] [cursor=pointer]':
+          - /url: /article/how-to-watch-mlb-2026-streaming-guide
+      - generic [ref=e425]:
+        - link "A composite of images from shows and films releasing this week." [ref=e426] [cursor=pointer]:
+          - /url: /article/new-to-streaming-march-20-2026
+          - img "A composite of images from shows and films releasing this week." [ref=e427]
+        - link "Movies" [ref=e428] [cursor=pointer]:
+          - /url: /category/movies
+        - link "What's new to streaming this week? (March 20, 2026)" [ref=e429] [cursor=pointer]:
+          - /url: /article/new-to-streaming-march-20-2026
+      - generic [ref=e430]:
+        - link "A composite of images from shows and films streaming this week." [ref=e431] [cursor=pointer]:
+          - /url: /article/new-to-streaming-march-6
+          - img "A composite of images from shows and films streaming this week." [ref=e432]
+        - link "Movies" [ref=e433] [cursor=pointer]:
+          - /url: /category/movies
+        - link "What's new to streaming this week? (March 6, 2026)" [ref=e434] [cursor=pointer]:
+          - /url: /article/new-to-streaming-march-6
+  - main
+  - generic [ref=e435]:
+    - generic [ref=e437]:
+      - separator [ref=e438]
+      - generic [ref=e439]: More on Mashable
+      - generic [ref=e440]:
+        - generic [ref=e442]:
+          - generic [ref=e443]:
+            - link "Airbnb now lets you book a ride to your accommodation" [ref=e444] [cursor=pointer]:
+              - /url: /article/airbnb-private-car-welcome-pickups
+            - generic [ref=e445]: An airport transfer right to your accom? Competitors hate to see it.
+            - generic [ref=e446]:
+              - time [ref=e447]: 16 minutes ago
+              - generic [ref=e448]:
+                - text: By
+                - link "Shannon Connellan" [ref=e449] [cursor=pointer]:
+                  - /url: /author/shannon-connellan
+          - link "Airbnb's travel option mocked up on a smartphone." [ref=e450] [cursor=pointer]:
+            - /url: /article/airbnb-private-car-welcome-pickups
+            - img "Airbnb's travel option mocked up on a smartphone." [ref=e452]
+        - generic [ref=e454]:
+          - generic [ref=e455]:
+            - link "'The Bear's Jon Bernthal and Ebon Moss-Bachrach reimagine 'Dog Day Afternoon' as a comedy on Broadway" [ref=e456] [cursor=pointer]:
+              - /url: /article/dog-day-afternoon-broadway-review-jon-bernthal
+            - generic [ref=e457]: How do you outdo Al Pacino?
+            - generic [ref=e458]:
+              - time [ref=e459]: 4 hours ago
+              - generic [ref=e460]:
+                - text: By
+                - link "Kristy Puchko" [ref=e461] [cursor=pointer]:
+                  - /url: /author/kristypuchko
+          - link "Jon Bernthal and Ebon Moss-Bachrach star in Broadway's \"Dog Day Afternoon.\"" [ref=e462] [cursor=pointer]:
+            - /url: /article/dog-day-afternoon-broadway-review-jon-bernthal
+            - img "Jon Bernthal and Ebon Moss-Bachrach star in Broadway's \"Dog Day Afternoon.\"" [ref=e464]
+        - generic [ref=e466]:
+          - generic [ref=e467]:
+            - link "NYT Pips hints, answers for March 31, 2026" [ref=e468] [cursor=pointer]:
+              - /url: /article/pips-nyt-games-hints-answers-easy-medium-hard-march-31-2026
+            - generic [ref=e469]: Stuck on Easy, Medium, or Hard? We have everything you need right here.
+            - generic [ref=e470]:
+              - time [ref=e471]: 8 hours ago
+              - generic [ref=e472]:
+                - text: By
+                - link "Mashable Team" [ref=e473] [cursor=pointer]:
+                  - /url: /author/mashable-team
+          - link "A phone with the Pips logo." [ref=e474] [cursor=pointer]:
+            - /url: /article/pips-nyt-games-hints-answers-easy-medium-hard-march-31-2026
+            - generic [ref=e476]:
+              - img [ref=e477]
+              - img "A phone with the Pips logo." [ref=e479]
+        - generic [ref=e481]:
+          - generic [ref=e482]:
+            - 'link "NYT Connections Sports Edition today: Hints and answers for March 31, 2026" [ref=e483] [cursor=pointer]':
+              - /url: /article/nyt-connections-sports-edition-hint-answer-today-march-31-2026
+            - generic [ref=e484]: "Everything you need to solve Connections Sports Edition #554."
+            - generic [ref=e485]:
+              - time [ref=e486]: 8 hours ago
+              - generic [ref=e487]:
+                - text: By
+                - link "Mashable Team" [ref=e488] [cursor=pointer]:
+                  - /url: /author/mashable-team
+          - link "A phone displaying the New York Times game 'Connections.'" [ref=e489] [cursor=pointer]:
+            - /url: /article/nyt-connections-sports-edition-hint-answer-today-march-31-2026
+            - generic [ref=e491]:
+              - img [ref=e492]
+              - img "A phone displaying the New York Times game 'Connections.'" [ref=e494]
+        - generic [ref=e496]:
+          - generic [ref=e497]:
+            - link "Hurdle hints and answers for March 31, 2026" [ref=e498] [cursor=pointer]:
+              - /url: /article/hurdle-hints-answers-march-31-2026
+            - generic [ref=e499]: Everything you need to win.
+            - generic [ref=e500]:
+              - time [ref=e501]: 9 hours ago
+              - generic [ref=e502]:
+                - text: By
+                - link "Mashable Team" [ref=e503] [cursor=pointer]:
+                  - /url: /author/mashable-team
+          - link "Hurdle game on a smartphone" [ref=e504] [cursor=pointer]:
+            - /url: /article/hurdle-hints-answers-march-31-2026
+            - img "Hurdle game on a smartphone" [ref=e506]
+        - generic [ref=e508]:
+          - generic [ref=e509]:
+            - link "Is Jane still alive in the 'Paradise' Season 2 finale?" [ref=e510] [cursor=pointer]:
+              - /url: /article/paradise-season-2-finale-is-jane-still-alive
+            - generic [ref=e511]: She lives to play Wii another day.
+            - generic [ref=e512]:
+              - time [ref=e513]: 20 hours ago
+              - generic [ref=e514]:
+                - text: By
+                - link "Belen Edwards" [ref=e515] [cursor=pointer]:
+                  - /url: /author/belen-edwards
+          - link "Nicole Brydon Bloom in \"Paradise.\"" [ref=e516] [cursor=pointer]:
+            - /url: /article/paradise-season-2-finale-is-jane-still-alive
+            - img "Nicole Brydon Bloom in \"Paradise.\"" [ref=e518]
+        - generic [ref=e520]:
+          - generic [ref=e521]:
+            - link "Vibe coding could be slowing Apple app store approvals, report reveals" [ref=e522] [cursor=pointer]:
+              - /url: /article/vibe-coding-could-be-slowing-apple-app-store-approvals
+            - generic [ref=e523]: Developers are waiting weeks for approvals.
+            - generic [ref=e524]:
+              - time [ref=e525]: 20 hours ago
+              - generic [ref=e526]:
+                - text: By
+                - link "Chance Townsend" [ref=e527] [cursor=pointer]:
+                  - /url: /author/chance-townsend
+          - link "The Apple Store logo appears on a smartphone screen" [ref=e528] [cursor=pointer]:
+            - /url: /article/vibe-coding-could-be-slowing-apple-app-store-approvals
+            - img "The Apple Store logo appears on a smartphone screen" [ref=e530]
+        - generic [ref=e532]:
+          - generic [ref=e533]:
+            - link "Bluesky announces AI app for custom feeds" [ref=e534] [cursor=pointer]:
+              - /url: /article/bluesky-announces-attie-ai-app-for-custom-feeds
+            - generic [ref=e535]: No coding experience? No problem.
+            - generic [ref=e536]:
+              - time [ref=e537]: 21 hours ago
+              - generic [ref=e538]:
+                - text: By
+                - link "Anna Iovine" [ref=e539] [cursor=pointer]:
+                  - /url: /author/anna-iovine
+          - link "bluesky logo on smartphone" [ref=e540] [cursor=pointer]:
+            - /url: /article/bluesky-announces-attie-ai-app-for-custom-feeds
+            - img "bluesky logo on smartphone" [ref=e542]
+        - generic [ref=e544]:
+          - generic [ref=e545]:
+            - link "The European Commission got hacked for the second time this year" [ref=e546] [cursor=pointer]:
+              - /url: /article/european-commission-hacked-data-stolen
+            - generic [ref=e547]: How about passing some regulation that requires European regulators to enforce better cybersecurity measures?
+            - generic [ref=e548]:
+              - time [ref=e549]: 22 hours ago
+              - generic [ref=e550]:
+                - text: By
+                - link "Stan Schroeder" [ref=e551] [cursor=pointer]:
+                  - /url: /author/stan-schroeder
+          - link "Europe flag" [ref=e552] [cursor=pointer]:
+            - /url: /article/european-commission-hacked-data-stolen
+            - img "Europe flag" [ref=e554]
+        - generic [ref=e556]:
+          - generic [ref=e557]:
+            - link "NYT Mini crossword answers, hints for March 30, 2026" [ref=e558] [cursor=pointer]:
+              - /url: /article/nyt-mini-crossword-answers-hints-march-30-2026
+            - generic [ref=e559]: Stuck on any of the clues? We have the answers you need.
+            - generic [ref=e560]:
+              - time [ref=e561]: 03/30/2026
+              - generic [ref=e562]:
+                - text: By
+                - link "Mashable Team" [ref=e563] [cursor=pointer]:
+                  - /url: /author/mashable-team
+          - link "Close-up view of crossword puzzle." [ref=e564] [cursor=pointer]:
+            - /url: /article/nyt-mini-crossword-answers-hints-march-30-2026
+            - generic [ref=e566]:
+              - img [ref=e567]
+              - img "Close-up view of crossword puzzle." [ref=e569]
+      - generic [ref=e570]:
+        - separator [ref=e571]
+        - button "Show more" [ref=e572] [cursor=pointer]
+    - text: ADVERTISEMENT
+  - generic [ref=e574]:
+    - generic [ref=e575]:
+      - generic [ref=e576]: The biggest stories of the day delivered to your inbox.
+      - generic [ref=e578]:
+        - textbox "Email" [ref=e579]:
+          - /placeholder: Enter Email
+        - button "Sign Me Up" [disabled] [ref=e580]
+        - textbox [ref=e581]: "1"
+    - generic [ref=e582]:
+      - text: These newsletters may contain advertising, deals, or affiliate links. By clicking Subscribe, you confirm you are 16+ and agree to our
+      - link "Terms of Use" [ref=e583] [cursor=pointer]:
+        - /url: https://www.ziffdavis.com/terms-of-use
+      - text: and
+      - link "Privacy Policy" [ref=e584] [cursor=pointer]:
+        - /url: https://www.ziffdavis.com/ztg-privacy-policy
+      - text: .
+  - contentinfo [ref=e585]:
+    - generic [ref=e586]:
+      - generic [ref=e587]:
+        - img [ref=e588]
+        - img [ref=e590]
+      - generic [ref=e592]:
+        - list [ref=e593]:
+          - listitem [ref=e594]:
+            - link "TECH" [ref=e596] [cursor=pointer]:
+              - /url: https://mashable.com/tech
+            - generic [ref=e597]:
+              - link "Android" [ref=e598] [cursor=pointer]:
+                - /url: https://mashable.com/category/android
+              - link "Antivirus" [ref=e599] [cursor=pointer]:
+                - /url: https://mashable.com/category/antivirus
+              - link "Apple" [ref=e600] [cursor=pointer]:
+                - /url: https://mashable.com/category/apple
+              - link "Artificial Intelligence" [ref=e601] [cursor=pointer]:
+                - /url: https://mashable.com/category/artificial-intelligence
+              - link "Cameras" [ref=e602] [cursor=pointer]:
+                - /url: https://mashable.com/category/cameras
+              - link "Creative Software" [ref=e603] [cursor=pointer]:
+                - /url: https://mashable.com/category/creative-software
+              - link "Cryptocurrency" [ref=e604] [cursor=pointer]:
+                - /url: https://mashable.com/category/cryptocurrency
+              - link "Desktops" [ref=e605] [cursor=pointer]:
+                - /url: https://mashable.com/category/desktops
+              - link "Gaming Consoles" [ref=e606] [cursor=pointer]:
+                - /url: https://mashable.com/category/gaming-consoles
+              - link "Headphones" [ref=e607] [cursor=pointer]:
+                - /url: https://mashable.com/category/headphones
+              - link "Laptops" [ref=e608] [cursor=pointer]:
+                - /url: https://mashable.com/category/laptops
+              - link "Microsoft" [ref=e609] [cursor=pointer]:
+                - /url: https://mashable.com/category/microsoft
+              - link "Mobile" [ref=e610] [cursor=pointer]:
+                - /url: https://mashable.com/category/mobile
+              - link "Productivity" [ref=e611] [cursor=pointer]:
+                - /url: https://mashable.com/category/productivity
+              - link "Smart Home" [ref=e612] [cursor=pointer]:
+                - /url: https://mashable.com/category/smart-home
+              - link "Social Media" [ref=e613] [cursor=pointer]:
+                - /url: https://mashable.com/category/social-media
+              - link "Speakers" [ref=e614] [cursor=pointer]:
+                - /url: https://mashable.com/category/speakers
+              - link "Tablets" [ref=e615] [cursor=pointer]:
+                - /url: https://mashable.com/category/tablets
+              - link "Tech Industry" [ref=e616] [cursor=pointer]:
+                - /url: https://mashable.com/category/tech-industry
+              - link "TikTok" [ref=e617] [cursor=pointer]:
+                - /url: https://mashable.com/category/tiktok
+              - link "Transportation" [ref=e618] [cursor=pointer]:
+                - /url: https://mashable.com/category/transportation
+              - link "TVs" [ref=e619] [cursor=pointer]:
+                - /url: https://mashable.com/category/tvs
+              - link "VPN" [ref=e620] [cursor=pointer]:
+                - /url: https://mashable.com/category/vpn
+              - link "Wifi/Routers" [ref=e621] [cursor=pointer]:
+                - /url: https://mashable.com/category/wifirouters
+          - listitem [ref=e622]:
+            - generic [ref=e623]:
+              - link "SCIENCE" [ref=e625] [cursor=pointer]:
+                - /url: https://mashable.com/science
+              - generic [ref=e626]:
+                - link "Animals" [ref=e627] [cursor=pointer]:
+                  - /url: https://mashable.com/category/animals
+                - link "Climate Change" [ref=e628] [cursor=pointer]:
+                  - /url: https://mashable.com/category/climate-change
+                - link "Environment" [ref=e629] [cursor=pointer]:
+                  - /url: https://mashable.com/category/environment
+                - link "NASA" [ref=e630] [cursor=pointer]:
+                  - /url: https://mashable.com/category/nasa
+                - link "Rocket Launches" [ref=e631] [cursor=pointer]:
+                  - /url: https://mashable.com/category/rocket-launches
+                - link "Space" [ref=e632] [cursor=pointer]:
+                  - /url: https://mashable.com/category/space
+            - generic [ref=e633]:
+              - link "GAMES" [ref=e635] [cursor=pointer]:
+                - /url: https://games.mashable.com/
+              - generic [ref=e636]:
+                - link "Arcade" [ref=e637] [cursor=pointer]:
+                  - /url: https://games.mashable.com/category/arcade
+                - link "Card" [ref=e638] [cursor=pointer]:
+                  - /url: https://games.mashable.com/category/card
+                - link "Casino" [ref=e639] [cursor=pointer]:
+                  - /url: https://games.mashable.com/category/casino
+                - link "Connections" [ref=e640] [cursor=pointer]:
+                  - /url: https://mashable.com/category/connections
+                - link "Daily" [ref=e641] [cursor=pointer]:
+                  - /url: https://games.mashable.com/category/daily
+                - link "Puzzles" [ref=e642] [cursor=pointer]:
+                  - /url: https://games.mashable.com/category/puzzles
+                - link "Strands" [ref=e643] [cursor=pointer]:
+                  - /url: https://mashable.com/category/strands
+                - link "Word" [ref=e644] [cursor=pointer]:
+                  - /url: https://games.mashable.com/category/word
+                - link "Wordle" [ref=e645] [cursor=pointer]:
+                  - /url: https://mashable.com/category/wordle
+            - link "SOCIAL GOOD" [ref=e647] [cursor=pointer]:
+              - /url: https://mashable.com/category/social-good
+            - generic [ref=e648]:
+              - link "DEALS" [ref=e650] [cursor=pointer]:
+                - /url: https://mashable.com/deals
+              - link "How we Select Deals" [ref=e652] [cursor=pointer]:
+                - /url: https://mashable.com/about/deals-coverage-explained
+          - listitem [ref=e653]:
+            - generic [ref=e654]:
+              - link "ENTERTAINMENT" [ref=e656] [cursor=pointer]:
+                - /url: https://mashable.com/entertainment
+              - generic [ref=e657]:
+                - link "DC Comics" [ref=e658] [cursor=pointer]:
+                  - /url: https://mashable.com/category/dc-comics
+                - link "Disney" [ref=e659] [cursor=pointer]:
+                  - /url: https://mashable.com/category/disney
+                - link "HBO" [ref=e660] [cursor=pointer]:
+                  - /url: https://mashable.com/category/hbo
+                - link "Hulu" [ref=e661] [cursor=pointer]:
+                  - /url: https://mashable.com/category/hulu
+                - link "Marvel" [ref=e662] [cursor=pointer]:
+                  - /url: https://mashable.com/category/marvel
+                - link "Movies" [ref=e663] [cursor=pointer]:
+                  - /url: https://mashable.com/category/movies
+                - link "Music" [ref=e664] [cursor=pointer]:
+                  - /url: https://mashable.com/category/music
+                - link "Peacock" [ref=e665] [cursor=pointer]:
+                  - /url: https://mashable.com/category/peacock
+                - link "Pixar" [ref=e666] [cursor=pointer]:
+                  - /url: https://mashable.com/category/pixar
+                - link "Podcasts" [ref=e667] [cursor=pointer]:
+                  - /url: https://mashable.com/category/podcasts
+                - link "Streaming" [ref=e668] [cursor=pointer]:
+                  - /url: https://mashable.com/category/streaming
+                - link "TV Shows" [ref=e669] [cursor=pointer]:
+                  - /url: https://mashable.com/category/tv-shows
+                - link "True Crime" [ref=e670] [cursor=pointer]:
+                  - /url: https://mashable.com/category/true-crime
+            - generic [ref=e671]:
+              - link "LIFE" [ref=e673] [cursor=pointer]:
+                - /url: https://mashable.com/life
+              - generic [ref=e674]:
+                - link "Careers" [ref=e675] [cursor=pointer]:
+                  - /url: https://mashable.com/category/careers
+                - link "Digital Culture" [ref=e676] [cursor=pointer]:
+                  - /url: https://mashable.com/category/digital-culture
+                - link "Education" [ref=e677] [cursor=pointer]:
+                  - /url: https://mashable.com/category/education
+                - link "Family & Parenting" [ref=e678] [cursor=pointer]:
+                  - /url: https://mashable.com/category/family-parenting
+                - link "Health & Wellness" [ref=e679] [cursor=pointer]:
+                  - /url: https://mashable.com/category/health-wellness
+                - link "House & Home" [ref=e680] [cursor=pointer]:
+                  - /url: https://mashable.com/category/house-home
+                - link "Mental Health" [ref=e681] [cursor=pointer]:
+                  - /url: https://mashable.com/category/mental-health
+                - link "Sex, Dating & Relationships" [ref=e682] [cursor=pointer]:
+                  - /url: https://mashable.com/category/sex-dating-relationships
+                - link "Sleep" [ref=e683] [cursor=pointer]:
+                  - /url: https://mashable.com/category/sleep
+          - listitem [ref=e684]:
+            - generic [ref=e685]:
+              - link "SHOP THE BEST" [ref=e687] [cursor=pointer]:
+                - /url: https://mashable.com/roundups
+              - generic [ref=e688]:
+                - link "All Beauty" [ref=e689] [cursor=pointer]:
+                  - /url: https://mashable.com/category/beauty
+                - link "All Earbuds" [ref=e690] [cursor=pointer]:
+                  - /url: https://mashable.com/category/earbuds
+                - link "All Kitchen" [ref=e691] [cursor=pointer]:
+                  - /url: https://mashable.com/category/kitchen
+                - link "All Robot Vacuums" [ref=e692] [cursor=pointer]:
+                  - /url: https://mashable.com/category/robot-vacuums
+                - link "Bluetooth Speakers" [ref=e693] [cursor=pointer]:
+                  - /url: https://mashable.com/roundup/best-bluetooth-speakers
+                - link "Budget Laptops" [ref=e694] [cursor=pointer]:
+                  - /url: https://mashable.com/roundup/best-cheap-laptops
+                - link "Dating Apps" [ref=e695] [cursor=pointer]:
+                  - /url: https://mashable.com/roundup/best-dating-apps
+                - link "E-Readers" [ref=e696] [cursor=pointer]:
+                  - /url: https://mashable.com/roundup/best-e-readers
+                - link "Gift Guides" [ref=e697] [cursor=pointer]:
+                  - /url: https://mashable.com/gifts
+                - link "Headphones" [ref=e698] [cursor=pointer]:
+                  - /url: https://mashable.com/roundup/best-noise-cancelling-headphones
+                - link "Hookup Apps" [ref=e699] [cursor=pointer]:
+                  - /url: https://mashable.com/roundup/best-hookup-apps
+                - link "iPads" [ref=e700] [cursor=pointer]:
+                  - /url: https://mashable.com/roundup/best-ipads
+                - link "Kindles" [ref=e701] [cursor=pointer]:
+                  - /url: https://mashable.com/roundup/best-kindles
+                - link "Laptops" [ref=e702] [cursor=pointer]:
+                  - /url: https://mashable.com/roundup/best-laptops
+                - link "Mashable Choice" [ref=e703] [cursor=pointer]:
+                  - /url: https://mashable.com/mashable-choice
+                - link "Mashable Selects" [ref=e704] [cursor=pointer]:
+                  - /url: https://mashable.com/category/mashable-selects
+                - link "Speakers" [ref=e705] [cursor=pointer]:
+                  - /url: https://mashable.com/roundup/best-portable-bluetooth-speakers
+                - link "Sexting Apps" [ref=e706] [cursor=pointer]:
+                  - /url: https://mashable.com/roundup/best-sexting-apps
+                - link "Macbooks" [ref=e707] [cursor=pointer]:
+                  - /url: https://mashable.com/roundup/the-best-macbooks
+                - link "Robot Vaccuums" [ref=e708] [cursor=pointer]:
+                  - /url: https://mashable.com/roundup/best-robot-vacuums
+                - link "Robot Vaccum & Mop" [ref=e709] [cursor=pointer]:
+                  - /url: https://mashable.com/roundup/best-robot-vacuum-and-mop
+                - link "VPNs" [ref=e710] [cursor=pointer]:
+                  - /url: https://mashable.com/roundup/best-vpns
+                - link "Windows Laptops" [ref=e711] [cursor=pointer]:
+                  - /url: https://mashable.com/roundup/the-best-windows-laptops
+          - listitem [ref=e712]:
+            - generic [ref=e713]:
+              - link "REVIEWS" [ref=e715] [cursor=pointer]:
+                - /url: https://mashable.com/review
+              - generic [ref=e716]:
+                - link "Adult Friend Finder" [ref=e717] [cursor=pointer]:
+                  - /url: https://mashable.com/review/adult-friend-finder-review-dating-site
+                - link "Bumble Premium" [ref=e718] [cursor=pointer]:
+                  - /url: https://mashable.com/review/bumble-premium-review
+                - link "Kindle Paperwhite" [ref=e719] [cursor=pointer]:
+                  - /url: https://mashable.com/review/kindle-paperwhite-signature-edition
+                - link "PS5 vs PS5 Slim" [ref=e720] [cursor=pointer]:
+                  - /url: https://mashable.com/article/ps5-vs-ps5-slim-differences
+                - link "Tinder Platinum" [ref=e721] [cursor=pointer]:
+                  - /url: https://mashable.com/review/tinder-platinum-review
+            - generic [ref=e722]:
+              - link "EVENTS" [ref=e724] [cursor=pointer]:
+                - /url: ""
+              - generic [ref=e725]:
+                - link "Black Friday" [ref=e726] [cursor=pointer]:
+                  - /url: https://mashable.com/category/black-friday
+                - link "CES" [ref=e727] [cursor=pointer]:
+                  - /url: https://mashable.com/category/ces
+                - link "Cyber Monday" [ref=e728] [cursor=pointer]:
+                  - /url: https://mashable.com/category/cyber-monday
+                - link "Prime Day" [ref=e729] [cursor=pointer]:
+                  - /url: https://mashable.com/category/prime-day
+                - link "Samsung Galaxy Unpacked" [ref=e730] [cursor=pointer]:
+                  - /url: https://mashable.com/category/samsung-unpacked
+                - link "WWDC" [ref=e731] [cursor=pointer]:
+                  - /url: https://mashable.com/category/wwdc
+            - link "VIDEOS" [ref=e733] [cursor=pointer]:
+              - /url: https://mashable.com/videos
+        - separator [ref=e734]
+        - list [ref=e735]:
+          - listitem [ref=e736]:
+            - link "About Mashable" [ref=e737] [cursor=pointer]:
+              - /url: https://mashable.com/about/mashable-staff-masthead
+          - listitem [ref=e738]:
+            - link "Editorial Standards" [ref=e739] [cursor=pointer]:
+              - /url: https://mashable.com/about/editorial-standards
+          - listitem [ref=e740]:
+            - link "Contact Us" [ref=e741] [cursor=pointer]:
+              - /url: https://mashable.com/about/contact-us
+          - listitem [ref=e742]:
+            - link "We're Hiring" [ref=e743] [cursor=pointer]:
+              - /url: https://www.j2global.com/careers/jobs/?brand=Mashable
+          - listitem [ref=e744]:
+            - link "Newsletters" [ref=e745] [cursor=pointer]:
+              - /url: https://mashable.com/newsletters
+          - listitem [ref=e746]:
+            - link "Sitemap" [ref=e747] [cursor=pointer]:
+              - /url: https://mashable.com/sitemap
+        - list [ref=e748]:
+          - listitem [ref=e749]:
+            - link "Mashable Facebook Page" [ref=e750] [cursor=pointer]:
+              - /url: https://www.facebook.com/mashable/
+              - img [ref=e751]
+          - listitem [ref=e753]:
+            - link "Mashable Twitter Page" [ref=e754] [cursor=pointer]:
+              - /url: https://twitter.com/mashable
+              - img [ref=e755]
+          - listitem [ref=e757]:
+            - link "Mashable Instagram Page" [ref=e758] [cursor=pointer]:
+              - /url: http://instagram.com/Mashable
+              - img [ref=e759]
+          - listitem [ref=e761]:
+            - link "Mashable Youtube Page" [ref=e762] [cursor=pointer]:
+              - /url: https://www.youtube.com/user/mashable
+              - img [ref=e763]
+          - listitem [ref=e765]:
+            - link "Mashable Pinterest Page" [ref=e766] [cursor=pointer]:
+              - /url: https://www.pinterest.com/mashable/
+              - img [ref=e767]
+          - listitem [ref=e769]:
+            - link "Mashable Tiktok Page" [ref=e770] [cursor=pointer]:
+              - /url: " https://www.tiktok.com/@mashable"
+              - img [ref=e771]
+          - listitem [ref=e773]:
+            - link "Mashable Flipboard Page" [ref=e774] [cursor=pointer]:
+              - /url: https://flipboard.com/@Mashable
+              - img [ref=e775]
+          - listitem [ref=e777]:
+            - link "Mashable Linkedin Page" [ref=e778] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/mashable
+              - img [ref=e779]
+          - listitem [ref=e781]:
+            - link "Mashable Feeds Page" [ref=e782] [cursor=pointer]:
+              - /url: https://mashable.com/feeds/rss/all
+              - img [ref=e783]
+        - separator [ref=e785]
+        - generic [ref=e786]:
+          - link "Ziff Davis" [ref=e788] [cursor=pointer]:
+            - /url: https://www.ziffdavis.com/
+            - img [ref=e789]
+          - separator [ref=e809]
+          - generic [ref=e810]:
+            - link "CNET" [ref=e812] [cursor=pointer]:
+              - /url: https://www.cnet.com/
+              - img [ref=e813]
+            - link "ZDNet" [ref=e819] [cursor=pointer]:
+              - /url: https://www.zdnet.com/
+              - img [ref=e820]
+            - link "PCMag" [ref=e827] [cursor=pointer]:
+              - /url: https://www.pcmag.com/
+              - img [ref=e828]
+            - link "Lifehacker" [ref=e836] [cursor=pointer]:
+              - /url: https://www.lifehacker.com/
+              - img [ref=e837]
+            - link "AskMen" [ref=e844] [cursor=pointer]:
+              - /url: https://www.askmen.com/
+              - img [ref=e845]
+            - link "Extreme Tech" [ref=e855] [cursor=pointer]:
+              - /url: https://www.extremetech.com/
+              - img [ref=e856]
+            - link "IGN" [ref=e862] [cursor=pointer]:
+              - /url: https://www.ign.com/
+              - img [ref=e863]
+            - link "Speed Test" [ref=e875] [cursor=pointer]:
+              - /url: https://www.speedtest.net/
+              - img [ref=e876]
+        - separator [ref=e890]
+        - generic [ref=e891]: ©2005–2026 Mashable, Inc., a Ziff Davis company. All Rights Reserved.
+        - generic [ref=e892]: Mashable is a registered trademark of Ziff Davis and may not be used by third parties without express written permission.
+        - list [ref=e893]:
+          - listitem [ref=e894]:
+            - link "About Ziff Davis" [ref=e895] [cursor=pointer]:
+              - /url: https://www.ziffdavis.com/about
+          - listitem [ref=e896]:
+            - link "Privacy Policy" [ref=e897] [cursor=pointer]:
+              - /url: https://www.ziffdavis.com/ztg-privacy-policy
+          - listitem [ref=e898]:
+            - link "Terms of Use" [ref=e899] [cursor=pointer]:
+              - /url: https://www.ziffdavis.com/terms-of-use
+          - listitem [ref=e900]:
+            - link "Advertise" [ref=e901] [cursor=pointer]:
+              - /url: https://ziffmedia.com/
+          - listitem [ref=e902]:
+            - link "Accessibility" [ref=e903] [cursor=pointer]:
+              - /url: https://www.ziffdavis.com/accessibility
+          - listitem [ref=e904]:
+            - link "Do Not Sell My Personal Information" [ref=e905] [cursor=pointer]:
+              - /url: https://dsar.mashable.com
+          - listitem [ref=e906]:
+            - button "ZiffDavis AdChoices AdChoices" [ref=e907] [cursor=pointer]:
+              - img "ZiffDavis AdChoices" [ref=e908]
+              - text: AdChoices
+          - listitem [ref=e909]:
+            - link "BBB Accredited Business Logo" [ref=e910] [cursor=pointer]:
+              - /url: https://www.bbb.org/us/ny/new-york/profile/digital-media/ziff-davis-llc-0121-531/#sealclick
+              - img [ref=e911]
+  - img [ref=e921] [cursor=pointer]
